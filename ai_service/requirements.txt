@@ -1,0 +1,31 @@
+# === Core Backend ===
+fastapi==0.115.0
+uvicorn==0.30.1
+starlette==0.38.6
+python-dotenv==1.0.1
+requests==2.32.3
+
+# === AI / NLP ===
+openai==1.47.0
+tiktoken==0.7.0
+transformers==4.44.2
+huggingface-hub==0.36.0
+tokenizers==0.19.1
+
+# === ML / Math ===
+torch==2.4.1
+scikit-learn==1.5.1
+numpy==1.26.4
+faiss-cpu==1.8.0.post1
+
+# === PDF / Document Handling ===
+PyMuPDF==1.24.3  # ✅ Stable version for Windows + Python 3.9
+# Removed: PyMuPDFb (caused DLL import issues)
+
+# === Validation ===
+pydantic==2.9.2
+pydantic-core==2.23.4
+annotated-types==0.7.0
+
+# === Misc ===
+jiter==0.11.1

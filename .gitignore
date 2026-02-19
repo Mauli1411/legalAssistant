@@ -1,0 +1,57 @@
+# ========================
+# Python
+# ========================
+ai_service/.venv/
+ai_service/venv/
+ai_service/env/
+ai_service/__pycache__/
+ai_service/*.pyc
+
+# ========================
+# Node / React
+# ========================
+legalassistant-frontend/node_modules/
+legalassistant-frontend/build/
+legalassistant-frontend/dist/
+
+# ========================
+# Spring Boot / Java
+# ========================
+legalassistant/target/
+legalassistant/*.log
+legalassistant/*.class
+
+# ========================
+# IDE
+# ========================
+.vscode/
+.idea/
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+# ========================
+# Secrets
+# ========================
+**/.env
+
+# ========================
+# Upload files / PDFs
+# ========================
+ai_service/uploads/
+legalassisant/uploads/
+
+# ========================
+# Vector DB / AI models
+# ========================
+ai_service/vstore/
+*.index
+*.pkl
+*.bin
+
+# ========================
+# OS / misc
+# ========================
+*.pdf
